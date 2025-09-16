@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de contrato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+       <div id="contrato">
+          <h2>Formulario de Contrato</h2>
+          <input type="text" placeholder="Digite seu Nome" required id="name">
+          <input type="text" placeholder="Digite seu Endereço" required id="endereco">
+          <input type="text" placeholder="Digite seu CEP" required id="CEP" oninput="formatCEP()" maxlength="10">
+          <input type="text" placeholder="Digite seu CPF" required id="CPF" oninput="formatCPF()" maxlength="14">
+          <input type="text" placeholder="Digite seu Telefone" required id="telefone" oninput="formatPhone()" maxlength="16">
+          <input type="text" placeholder="Digite seu CNPJ" required id="CNPJ" oninput="formatCNPJ()" maxlength="18">
+          <input type="text" placeholder="Digite seu Codigo" required id="codigo" oninput="formatCod()" maxlength="20">
+          <button id="buttonSend" onclick="sendForm()" type="button">ENVIAR</button>
+       </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
